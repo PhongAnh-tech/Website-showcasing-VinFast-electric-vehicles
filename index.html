@@ -1,0 +1,619 @@
+﻿<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VinFast - hệ sinh thái xe điện, dịch vụ và năng lượng xanh.">
+  <title>Trang chủ | VinFast</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/account-admin.css">
+  <link rel="stylesheet" href="css/showcase.css">
+  <link rel="stylesheet" href="css/home-extras.css">
+  <script defer src="js/products.js"></script>
+  <script defer src="js/vehicle-details.js"></script>
+  <script defer src="js/cart.js"></script>
+  <script defer src="js/filters.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/account.js"></script>
+  <script defer src="js/admin.js"></script>
+</head>
+<body data-page="home">
+  <header data-site-header></header>
+  <main>
+    <!-- Trang chủ -->
+    <section class="page-view" id="home" data-page-view="home">
+      <section class="home-hero">
+        <div class="hero-placeholder">
+          <img class="home-hero-image" data-home-banner src="assets/images/home-banner-01.png" alt="Banner VinFast - Chất của người dẫn đầu">
+          <div class="hero-slide-controls" aria-label="Điều khiển banner">
+            <button class="hero-slide-button" type="button" data-banner-previous aria-label="Banner trước">‹</button>
+            <button class="hero-slide-button" type="button" data-banner-next aria-label="Banner tiếp theo">›</button>
+          </div>
+        </div>
+      </section>
+      <section class="model-showcase section-shell" aria-labelledby="home-model-heading">
+        <div class="tabs" role="tablist" aria-label="Loại xe">
+          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-model-group="personal">Xe cá nhân</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-model-group="service">Xe dịch vụ</button>
+        </div>
+        <div class="model-picker" aria-label="Chọn mẫu xe">
+          <div class="model-picker-items" data-model-list></div>
+        </div>
+        <div class="featured-model">
+          <div class="image-placeholder vehicle-placeholder" data-featured-image>
+            <img data-featured-vehicle src="assets/images/car-vf-wild.png" alt="Ô tô điện VF Wild">
+            <button class="showcase-arrow showcase-arrow-previous" type="button" data-model-prev aria-label="Mẫu xe trước">‹</button>
+            <button class="showcase-arrow showcase-arrow-next" type="button" data-model-next aria-label="Mẫu xe tiếp theo">›</button>
+          </div>
+          <h1 id="home-model-heading" class="visually-hidden" data-featured-name>VF WILD</h1>
+          <div class="vehicle-spec-bar">
+            <div class="vehicle-spec">
+              <strong data-featured-type>Bán tải điện</strong>
+              <span>Dòng xe</span>
+            </div>
+            <div class="vehicle-spec">
+              <strong data-featured-seats>5 chỗ</strong>
+              <span>Số chỗ ngồi</span>
+            </div>
+            <div class="vehicle-spec">
+              <strong data-featured-range>~1.000 km (NEDC)</strong>
+              <span data-featured-range-label>Di chuyển</span>
+            </div>
+            <div class="vehicle-price-action">
+              <span class="vehicle-price"><span class="price-dot" aria-hidden="true"></span><span>Giá niêm yết <strong data-featured-price>860 triệu đồng</strong></span></span>
+              <a class="button button-primary" href="#cars">Xem chi tiết</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-bike-showcase" aria-labelledby="home-bike-heading">
+        <h2 id="home-bike-heading" class="visually-hidden" data-home-bike-name>Viper</h2>
+        <div class="tabs bike-category-tabs" role="tablist" aria-label="Phân khúc xe máy điện">
+          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-bike-group="premium">Cao cấp</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-bike-group="mid">Trung cấp</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-bike-group="popular">Phổ thông</button>
+        </div>
+        <div class="model-picker bike-model-picker" aria-label="Chọn mẫu xe máy điện">
+          <div class="model-picker-items" data-bike-model-list role="tablist" aria-label="Mẫu xe máy điện"></div>
+        </div>
+        <div class="featured-bike">
+          <div class="image-placeholder bike-showcase-image">
+            <img data-home-bike-image src="assets/images/bike-viper.png" alt="Xe máy điện Viper">
+            <button class="showcase-arrow showcase-arrow-previous" type="button" data-bike-prev aria-label="Mẫu xe máy điện trước">‹</button>
+            <button class="showcase-arrow showcase-arrow-next" type="button" data-bike-next aria-label="Mẫu xe máy điện tiếp theo">›</button>
+          </div>
+          <div class="bike-spec-bar">
+              <div class="bike-spec">
+              <strong><span data-home-bike-speed>70</span> <small data-home-bike-speed-unit>km/h</small></strong>
+              <span>Tốc độ tối đa</span>
+            </div>
+            <div class="bike-spec">
+              <strong data-home-bike-range>~156 km/lần sạc</strong>
+              <span>Quãng đường 1 lần sạc</span>
+            </div>
+            <div class="bike-spec">
+              <strong><span data-home-bike-extra>35</span> <small data-home-bike-extra-unit>lít</small></strong>
+              <span data-home-bike-extra-label>Công suất tối đa</span>
+            </div>
+            <div class="bike-price-action">
+              <span class="bike-price">
+                <span class="price-dot" aria-hidden="true"></span>
+                <span>Giá niêm yết <strong data-home-bike-price>35 triệu đồng</strong></span>
+              </span>
+              <a class="button button-primary" href="#bikes">Xem chi tiết</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-accessories section-shell" aria-labelledby="home-accessories-title">
+        <h2 class="visually-hidden" id="home-accessories-title">Phụ kiện VinFast nổi bật</h2>
+        <div class="home-accessories-grid">
+          <div class="home-accessory-links">
+            <a class="home-accessory-card" href="#accessories"><span class="home-accessory-image"><img src="assets/images/accessory-vf9-battery-cover.png" alt="" loading="lazy"></span><span class="home-accessory-copy"><strong>Tấm che pin cao áp</strong><span>Xem thêm</span></span></a>
+            <a class="home-accessory-card" href="#accessories"><span class="home-accessory-image"><img src="assets/images/accessory-vf9-robot.png" alt="" loading="lazy"></span><span class="home-accessory-copy"><strong>Bộ Xếp Hình Robot VinFast VF 9</strong><span>Xem thêm</span></span></a>
+            <a class="home-accessory-card" href="#accessories"><span class="home-accessory-image"><img src="assets/images/accessory-umbrella-black.png" alt="" loading="lazy"></span><span class="home-accessory-copy"><strong>Ô cao cấp</strong><span>Xem thêm</span></span></a>
+            <a class="home-accessory-card" href="#accessories"><span class="home-accessory-image"><img src="assets/images/accessory-home-charger-3kw.png" alt="" loading="lazy"></span><span class="home-accessory-copy"><strong>Sạc tại nhà 3KW</strong><span>Xem thêm</span></span></a>
+          </div>
+          <a class="home-accessory-promo" href="#cars" aria-label="Khám phá ưu đãi Smart Connect">
+            <img src="assets/images/home-accessory-promo.png" alt="Ưu đãi Smart Connect 6 tháng dành cho chủ xe VinFast" loading="lazy">
+          </a>
+        </div>
+      </section>
+    </section>
+
+    <!-- Trang giới thiệu VinFast -->
+    <section class="page-view" id="about" data-page-view="about" hidden>
+      <section class="story-hero">
+        <div class="story-copy">
+          <p class="eyebrow">Giới thiệu về</p>
+          <h1>Công ty VinFast</h1>
+          <p>VinFast là công ty thành viên thuộc tập đoàn Vingroup, một trong những Tập đoàn Kinh tế tư nhân đa ngành lớn nhất Châu Á.</p>
+          <p>Với triết lý “Đặt khách hàng làm trọng tâm”, VinFast không ngừng sáng tạo để tạo ra các sản phẩm đẳng cấp và xuất sắc cho mọi người.</p>
+        </div>
+        <div class="image-placeholder story-image">
+          <img src="assets/images/about-hero-car-zoom.png" alt="Ô tô điện VinFast">
+        </div>
+      </section>
+    </section>
+
+    <!-- Trang danh mục ô tô -->
+    <section class="page-view catalog-layout section-shell" id="cars" data-page-view="cars" data-catalog="cars" hidden>
+      <aside class="catalog-sidebar" aria-label="Danh mục ô tô">
+        <div class="side-links category-labels" aria-label="Danh mục ô tô">
+          <button type="button" class="is-current" data-category-filter="personal" aria-pressed="true">
+            Xe cá nhân
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+          <button type="button" data-category-filter="service" aria-pressed="false">
+            Xe dịch vụ
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+          <button type="button" data-category-filter="gasoline" aria-pressed="false">
+            Động cơ xăng
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+        </div>
+        <div class="sidebar-divider"></div>
+        <h3>Công cụ hỗ trợ khách hàng</h3>
+        <a class="support-link" href="#test-drive">Đăng ký lái thử <span aria-hidden="true">→</span></a>
+      </aside>
+      <section class="catalog-main" id="vehicle-list">
+        <div class="product-grid vehicle-grid" data-product-grid></div>
+        <div class="catalog-close">
+          <a class="button button-soft" href="#home">Đóng</a>
+        </div>
+      </section>
+      <section class="car-detail-view" data-car-detail-view hidden>
+        <div class="car-detail-toolbar">
+          <button type="button" class="car-detail-back" data-car-detail-close>← Quay lại danh sách ô tô</button>
+          <div class="car-detail-tabs" aria-label="Thông tin xe">
+            <span class="is-active">Thông tin xe</span>
+            <a href="#test-drive">Đăng ký lái thử</a>
+          </div>
+        </div>
+        <div class="car-detail-content" data-car-detail-content></div>
+      </section>
+    </section>
+
+    <!-- Trang danh mục xe máy điện -->
+    <section class="page-view catalog-layout section-shell" id="bikes" data-page-view="bikes" data-catalog="bikes" hidden>
+      <aside class="catalog-sidebar" aria-label="Danh mục xe máy điện">
+        <div class="side-links category-labels" aria-label="Danh mục xe máy điện">
+          <button type="button" class="is-current" data-category-filter="premium" aria-pressed="true">
+            Xe cao cấp
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+          <button type="button" data-category-filter="mid" aria-pressed="false">
+            Xe trung cấp
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+          <button type="button" data-category-filter="popular" aria-pressed="false">
+            Xe phổ thông
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+        </div>
+        <div class="sidebar-divider"></div>
+        <h3>Công cụ hỗ trợ khách hàng</h3>
+        <a class="support-link" href="#test-drive">Đăng ký lái thử <span aria-hidden="true">→</span></a>
+      </aside>
+      <section class="catalog-main">
+        <div class="product-grid bike-grid" data-product-grid></div>
+        <div class="catalog-close">
+          <a class="button button-soft" href="#home">Đóng</a>
+        </div>
+      </section>
+      <section class="car-detail-view bike-detail-view" data-bike-detail-view hidden>
+        <div class="car-detail-toolbar">
+          <button type="button" class="car-detail-back" data-bike-detail-close>← Quay lại danh sách xe máy điện</button>
+          <div class="car-detail-tabs" aria-label="Thông tin xe máy điện">
+            <span class="is-active">Thông tin xe</span>
+            <a href="#test-drive">Đăng ký lái thử</a>
+          </div>
+        </div>
+        <div class="car-detail-content" data-bike-detail-content></div>
+      </section>
+    </section>
+
+    <!-- Trang phụ kiện -->
+    <section class="page-view" id="accessories" data-page-view="accessories" data-catalog="accessories" hidden>
+      <section class="accessory-intro section-shell">
+        <aside class="category-box">
+          <h1>Danh mục sản phẩm</h1>
+          <button type="button" class="category-choice is-current" data-category-filter="all" aria-pressed="true">Sản phẩm mới</button>
+          <button type="button" class="category-choice" data-category-filter="lifestyle" aria-pressed="false">Phong cách sống</button>
+          <div class="category-choice-row">
+            <button type="button" class="category-choice" data-category-filter="car-electric" aria-pressed="false">Phụ kiện ô tô điện</button>
+            <button type="button" class="category-toggle" data-category-toggle aria-label="Mở danh mục phụ kiện ô tô điện" aria-expanded="false" aria-controls="electric-accessory-submenu">
+              <span aria-hidden="true">⌄</span>
+            </button>
+          </div>
+          <div class="category-submenu" id="electric-accessory-submenu" aria-label="Danh mục phụ kiện ô tô điện" hidden>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf9" aria-pressed="false">Phụ kiện VF9</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf8" aria-pressed="false">Phụ kiện VF8</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf7" aria-pressed="false">Phụ kiện VF7</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf6" aria-pressed="false">Phụ kiện VF6</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="nerio-green" aria-pressed="false">Phụ kiện Nerio Green</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="limo-green" aria-pressed="false">Phụ kiện Limo Green</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf5" aria-pressed="false">Phụ kiện VF5</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf3" aria-pressed="false">Phụ kiện VF3</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="ec-van" aria-pressed="false">Phụ kiện EC Van</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="minio-green" aria-pressed="false">Phụ kiện Minio Green</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="charging" aria-pressed="false">Sạc ô tô điện</button>
+          </div>
+          <button type="button" class="category-choice" data-category-filter="bike" aria-pressed="false">Phụ kiện xe máy điện</button>
+          <button type="button" class="category-choice" data-category-filter="car-gasoline" aria-pressed="false">Phụ kiện ô tô xăng</button>
+        </aside>
+        <div class="accessory-banner">
+          <img src="assets/images/accessory-banner.jpg" alt="Banner phụ kiện xe VinFast">
+        </div>
+      </section>
+      <section class="section-shell accessory-catalog">
+        <div class="catalog-toolbar accessory-toolbar">
+          <label class="category-select">Chọn danh mục phụ kiện
+            <select data-mobile-category aria-label="Chọn danh mục phụ kiện">
+              <option value="all">Sản phẩm mới · Tất cả danh mục</option>
+              <option value="lifestyle">Phong cách sống</option>
+              <option value="car-electric">Phụ kiện ô tô điện · Tất cả mẫu xe</option>
+              <option value="vf9">Phụ kiện VF9</option>
+              <option value="vf8">Phụ kiện VF8</option>
+              <option value="vf7">Phụ kiện VF7</option>
+              <option value="vf6">Phụ kiện VF6</option>
+              <option value="nerio-green">Phụ kiện Nerio Green</option>
+              <option value="limo-green">Phụ kiện Limo Green</option>
+              <option value="vf5">Phụ kiện VF5</option>
+              <option value="vf3">Phụ kiện VF3</option>
+              <option value="ec-van">Phụ kiện EC Van</option>
+              <option value="minio-green">Phụ kiện Minio Green</option>
+              <option value="charging">Sạc ô tô điện</option>
+              <option value="bike">Phụ kiện xe máy điện</option>
+              <option value="car-gasoline">Phụ kiện ô tô xăng</option>
+            </select>
+          </label>
+          <label class="search-field">
+            <span class="visually-hidden">Tìm kiếm sản phẩm</span>
+            <input type="search" data-search placeholder="Tìm kiếm sản phẩm?">
+            <span aria-hidden="true">⌕</span>
+          </label>
+          <label>
+            Sắp xếp
+            <select data-sort>
+              <option value="newest">Mới nhất</option>
+              <option value="name">Tên A–Z</option>
+              <option value="price-asc">Giá tăng dần</option>
+              <option value="price-desc">Giá giảm dần</option>
+            </select>
+          </label>
+          <p>Hiển thị <strong data-result-count>0</strong> sản phẩm</p>
+          <button class="cart-open button button-soft" type="button" data-cart-open aria-label="Mở giỏ hàng">
+            <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6"></path>
+              <circle cx="10" cy="19" r="1.3"></circle>
+              <circle cx="18" cy="19" r="1.3"></circle>
+            </svg>
+            <span data-cart-count>0</span>
+          </button>
+        </div>
+        <p class="demo-notice">Danh sách và giá sản phẩm được cập nhật theo tài liệu bạn cung cấp.</p>
+        <div class="product-grid accessory-grid" data-product-grid></div>
+        <button class="button button-outline load-more" type="button" data-load-more hidden>Xem thêm</button>
+      </section>
+    </section>
+
+    <!-- Trang dịch vụ hậu mãi -->
+    <section class="page-view after-sales-page" id="aftersales" data-page-view="aftersales" hidden>
+      <section class="service-overview">
+        <div class="service-heading">
+          <h1>Đồng hành dài lâu - An tâm mọi cung đường</h1>
+          <p>Đặt khách hàng làm trung tâm, VinFast không ngừng hoàn thiện hệ sinh thái hậu mãi toàn diện với chính sách bảo hành hàng đầu, mạng lưới dịch vụ phủ rộng và đội ngũ hỗ trợ luôn sẵn sàng, mang đến sự an tâm trong suốt hành trình sở hữu xe.</p>
+          <div class="service-policies" aria-label="Chính sách bảo hành">
+            <a href="#warranty">Chính sách bảo hành ô tô</a>
+            <a href="#warranty">Chính sách bảo hành xe máy</a>
+          </div>
+        </div>
+        <div class="service-cards">
+          <article class="service-card" id="warranty">
+            <img src="assets/images/service-warranty-10-years.png" alt="Khách hàng được tư vấn tại trung tâm dịch vụ VinFast">
+            <strong>Bảo hành đến 10 năm</strong>
+          </article>
+          <article class="service-card service-card-featured" id="maintenance">
+            <img src="assets/images/service-repair-time.png" alt="Kỹ thuật viên VinFast kiểm tra xe">
+            <div>
+              <strong>Cam kết thời gian sửa chữa</strong>
+              <span>Minh bạch, đúng thời gian cam kết.*</span>
+            </div>
+          </article>
+          <article class="service-card" id="repair">
+            <img src="assets/images/service-nationwide-workshops.png" alt="Xưởng dịch vụ VinFast với thiết bị nâng xe">
+            <strong>Xưởng dịch vụ toàn quốc</strong>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- Trang lựa chọn Pin và trạm sạc -->
+    <section class="page-view charging-landing" id="charging" data-page-view="charging" hidden>
+      <section class="charging-choices section-shell">
+        <a class="charging-card" href="#car-charging">
+          <span class="image-placeholder">
+            <img src="assets/images/charging-car.png" alt="Ô tô điện VinFast">
+          </span>
+          <h1>Pin và trạm sạc Ô tô điện</h1>
+          <span class="text-link">Tìm hiểu thêm <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="charging-card" href="#bike-charging">
+          <span class="image-placeholder">
+            <img src="assets/images/charging-bike.png" alt="Xe máy điện VinFast">
+          </span>
+          <h2>Pin và trạm sạc Xe máy điện</h2>
+          <span class="text-link">Tìm hiểu thêm <span aria-hidden="true">→</span></span>
+        </a>
+      </section>
+    </section>
+
+    <!-- Trang Pin và trạm sạc ô tô điện -->
+    <section class="page-view charging-subpage" id="car-charging" data-page-view="car-charging" hidden>
+      <div class="charging-back-wrap"><a class="charging-back-link" href="#charging">← Quay lại Pin và trạm sạc</a></div>
+      <section class="charging-feature section-shell">
+        <div class="charging-feature-copy">
+          <p class="charging-caption">Tiết kiệm chi phí</p>
+          <h1>Thuê pin ô tô điện linh hoạt</h1>
+          <p>Với phương châm luôn đặt lợi ích khách hàng lên hàng đầu, VinFast áp dụng chính sách cho thuê pin độc đáo, ưu việt và khác biệt với các mô hình cho thuê pin trước đây.</p>
+          <a class="button button-primary" href="mailto:support.vn@vinfastauto.com?subject=Chinh%20sach%20thue%20pin%20o%20to">CHÍNH SÁCH THUÊ PIN</a>
+        </div>
+        <img class="charging-feature-image" src="assets/images/pin-car-rental.png" alt="Ô tô điện VinFast tại điểm sạc">
+      </section>
+      <section class="charging-solutions section-shell" id="car-charging-solutions">
+        <img class="charging-solutions-image" src="assets/images/pin-car-charging-station.png" alt="Trạm sạc ô tô điện VinFast">
+        <div class="charging-feature-copy">
+          <p class="charging-caption">Thuận tiện</p>
+          <h2>Đa dạng giải pháp sạc</h2>
+          <p>VinFast cung cấp đa dạng giải pháp sạc để đáp ứng nhu cầu sử dụng của khách hàng một cách thuận tiện.</p>
+          <div class="charging-action-links">
+            <a class="button button-primary" href="mailto:support.vn@vinfastauto.com?subject=Tram%20sac%20cong%20cong">TRẠM SẠC CÔNG CỘNG</a>
+            <a class="button button-outline" href="mailto:support.vn@vinfastauto.com?subject=Thiet%20bi%20sac%20di%20dong">THIẾT BỊ SẠC DI ĐỘNG</a>
+          </div>
+        </div>
+      </section>
+      <section class="charging-benefits-section">
+        <div class="section-shell">
+          <h2>Lợi ích của thuê pin</h2>
+          <div class="charging-benefit-grid">
+            <article class="charging-benefit-card"><span aria-hidden="true">₫</span><p>Khách hàng không tốn tiền sửa chữa, bảo dưỡng pin.</p></article>
+            <article class="charging-benefit-card"><span aria-hidden="true">⚡</span><p>Khách hàng sử dụng điều hòa, sưởi bằng điện với chi phí rẻ hơn chạy xăng.</p></article>
+            <article class="charging-benefit-card"><span aria-hidden="true">✓</span><p>Nếu di chuyển nhiều hàng tháng, chi phí thuê pin và tiền sạc có thể tiết kiệm hơn so với xe xăng cùng hạng.</p></article>
+          </div>
+        </div>
+      </section>
+      <figure class="charging-wide-banner"><img src="assets/images/pin-car-banner.png" alt="Hai mẫu ô tô điện VinFast trên đường núi"></figure>
+    </section>
+
+    <!-- Trang Pin và trạm sạc xe máy điện -->
+    <section class="page-view charging-subpage" id="bike-charging" data-page-view="bike-charging" hidden>
+      <div class="charging-back-wrap"><a class="charging-back-link" href="#charging">← Quay lại Pin và trạm sạc</a></div>
+      <section class="charging-feature section-shell">
+        <div class="charging-feature-copy">
+          <p class="charging-caption">Tiết kiệm chi phí</p>
+          <h1>Thuê pin xe máy linh hoạt</h1>
+          <p>Với phương châm luôn đặt lợi ích khách hàng lên hàng đầu, VinFast áp dụng chính sách thuê pin linh hoạt, giúp khách hàng chủ động lựa chọn phương án sử dụng phù hợp.</p>
+          <a class="button button-primary" href="mailto:support.vn@vinfastauto.com?subject=Chinh%20sach%20thue%20pin%20xe%20may">CHÍNH SÁCH THUÊ PIN</a>
+        </div>
+        <img class="charging-feature-image" src="assets/images/pin-bike-charging-station.png" alt="Khu vực trạm sạc xe máy điện VinFast">
+      </section>
+      <section class="charging-benefits-section">
+        <div class="section-shell">
+          <h2>Lợi ích của thuê pin</h2>
+          <div class="charging-benefit-grid">
+            <article class="charging-benefit-card"><span aria-hidden="true">₫</span><p>Không tốn chi phí mua pin và không phải chịu rủi ro về pin với chi phí thuê hợp lý.</p></article>
+            <article class="charging-benefit-card"><span aria-hidden="true">⚡</span><p>Sạc pin tại hệ thống trạm sạc rộng khắp của VinFast.</p></article>
+            <article class="charging-benefit-card"><span aria-hidden="true">✓</span><p>Nhận được sự hỗ trợ tốt nhất từ VinFast nhờ công nghệ quản lý pin tiên tiến.</p></article>
+          </div>
+        </div>
+      </section>
+      <figure class="charging-wide-banner charging-bike-banner"><img src="assets/images/pin-bike-battery.png" alt="Cụm pin xe máy điện VinFast"></figure>
+    </section>
+    <!-- Trang giải pháp năng lượng -->
+    <section class="page-view" id="energy" data-page-view="energy" hidden>
+      <section class="energy-hero image-placeholder">
+        <img class="energy-hero-image" src="assets/images/energy-banner.jpeg" alt="Hệ thống lưu trữ năng lượng VinFast Energy giữa cảnh quan tuabin gió">
+        <div class="energy-copy">
+          <p class="eyebrow">VINFAST ENERGY</p>
+          <h1>Giải pháp lưu trữ năng lượng VinFast Energy</h1>
+          <a class="button button-primary" href="mailto:support.vn@vinfastauto.com">Liên hệ tư vấn</a>
+        </div>
+        <div class="energy-solutions">
+          <a href="#residential">Giải pháp lưu trữ năng lượng dân dụng</a>
+          <a href="#industrial">Giải pháp lưu trữ năng lượng dạng tủ</a>
+          <a href="#container">Giải pháp lưu trữ năng lượng 20FT Container</a>
+        </div>
+      </section>
+      <section class="section-shell energy-solutions-section" aria-labelledby="energy-solutions-heading">
+        <div class="energy-solutions-heading">
+          <p class="eyebrow">VINFAST ENERGY</p>
+          <h2 id="energy-solutions-heading">Nhóm giải pháp đa dạng đáp ứng mọi nhu cầu của khách hàng</h2>
+        </div>
+        <div class="energy-solution-grid">
+          <article class="energy-solution-card" id="residential">
+            <div class="energy-solution-copy">
+              <span class="energy-solution-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"></path></svg>
+              </span>
+              <h3>Giải pháp lưu trữ năng lượng dân dụng</h3>
+              <a class="energy-solution-link" href="mailto:support.vn@vinfastauto.com">TÌM HIỂU</a>
+            </div>
+            <div class="energy-solution-image">
+              <img src="assets/images/energy-residential.png" alt="Bộ lưu trữ năng lượng dân dụng VinFast Energy">
+            </div>
+          </article>
+          <article class="energy-solution-card" id="industrial">
+            <div class="energy-solution-copy">
+              <span class="energy-solution-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 7h6M9 11h6M9 15h2m5 1v4m-2-2h4"></path></svg>
+              </span>
+              <h3>Giải pháp lưu trữ năng lượng dạng tủ</h3>
+              <a class="energy-solution-link" href="mailto:support.vn@vinfastauto.com">TÌM HIỂU</a>
+            </div>
+            <div class="energy-solution-image">
+              <img src="assets/images/energy-cabinet.png" alt="Tủ lưu trữ năng lượng VinFast Energy">
+            </div>
+          </article>
+          <article class="energy-solution-card" id="container">
+            <div class="energy-solution-copy">
+              <span class="energy-solution-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4m-9 4v10"></path></svg>
+              </span>
+              <h3>Giải pháp lưu trữ năng lượng 20FT Container</h3>
+              <a class="energy-solution-link" href="mailto:support.vn@vinfastauto.com">TÌM HIỂU</a>
+            </div>
+            <div class="energy-solution-image">
+              <img src="assets/images/energy-container-20ft.png" alt="Container lưu trữ năng lượng VinFast Energy">
+            </div>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <!-- Tài khoản khách hàng -->
+    <section class="page-view account-page" id="account" data-page-view="account" hidden>
+      <section class="account-panel">
+        <div data-account-signed-out>
+          <form class="account-form" data-login-form novalidate>
+            <h1>Đăng nhập</h1>
+            <label class="form-control"><span class="visually-hidden">Tài khoản hoặc email</span><input type="text" name="identifier" autocomplete="username" placeholder="Tài khoản hoặc email" required></label>
+            <label class="form-control password-control"><span class="visually-hidden">Mật khẩu</span><input type="password" name="password" autocomplete="current-password" placeholder="Mật khẩu" required><button type="button" data-toggle-password aria-label="Hiện mật khẩu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg></button></label>
+            <div class="account-options"><label><input type="checkbox" name="remember"> Ghi nhớ tài khoản</label><button type="button" class="text-button" data-account-help>Quên mật khẩu?</button></div>
+            <button class="button account-submit" type="submit" disabled>Đăng nhập</button>
+            <p class="form-message" data-login-message role="status"></p>
+
+            <div class="account-register"><p>Chưa có tài khoản?</p><button class="button button-outline" type="button" data-show-register>Đăng ký tài khoản</button></div>
+          </form>
+          <form class="account-form" data-register-form hidden novalidate>
+            <h1>Đăng ký tài khoản</h1>
+            <label class="form-control"><span class="visually-hidden">Họ và tên</span><input name="name" autocomplete="name" placeholder="Họ và tên" required maxlength="80"></label>
+            <label class="form-control"><span class="visually-hidden">Email</span><input name="email" type="email" autocomplete="email" placeholder="Email" required></label>
+            <label class="form-control"><span class="visually-hidden">Số điện thoại</span><input name="phone" type="tel" autocomplete="tel" placeholder="Số điện thoại"></label>
+            <label class="form-control"><span class="visually-hidden">Mật khẩu</span><input name="password" type="password" autocomplete="new-password" placeholder="Mật khẩu (ít nhất 8 ký tự)" required minlength="8"></label>
+            <div class="password-rules"><b>Mật khẩu bao gồm</b><span>✓ Ít nhất 8 ký tự</span><span>✓ Chữ hoa và chữ thường</span><span>✓ Ít nhất 1 số</span></div>
+            <label class="form-control"><span class="visually-hidden">Nhập lại mật khẩu</span><input name="passwordConfirm" type="password" autocomplete="new-password" placeholder="Nhập lại mật khẩu" required minlength="8"></label>
+            <label class="consent-row account-consent"><input name="terms" type="checkbox" required><span>Tôi đồng ý với Điều khoản và Điều kiện.</span></label>
+            <label class="consent-row account-consent"><input name="marketing" type="checkbox"><span>Đăng ký nhận thông tin khuyến mãi và dịch vụ.</span></label>
+            <label class="consent-row account-consent"><input name="privacy" type="checkbox" required><span>Tôi đồng ý với Chính sách Bảo vệ Dữ liệu cá nhân.</span></label>
+            <button class="button account-submit" type="submit" disabled>Đăng ký</button><p class="form-message" data-register-message role="status"></p>
+            <button class="text-button account-back" type="button" data-show-login>Đã có tài khoản? Đăng nhập</button>
+          </form>
+        </div>
+        <section class="account-profile" data-account-profile hidden>
+          <div class="account-workspace">
+            <aside class="account-sidebar">
+              <section class="account-sidebar-card account-welcome-card"><span class="account-avatar-large" data-profile-avatar>V</span><div><small>Xin chào,</small><strong data-profile-name></strong></div></section>
+              <section class="account-sidebar-card vinclub-card"><strong>VinClub</strong><p>Liên kết tài khoản để nhận thông tin và ưu đãi dành cho khách hàng.</p><a href="#about">Tìm hiểu thêm</a></section>
+              <nav class="account-side-nav" aria-label="Khu vực tài khoản">
+                <strong>THÔNG TIN XE</strong><button type="button" data-account-panel-link="cars">Xe của tôi</button>
+                <strong>ĐẶT HÀNG VÀ DỊCH VỤ</strong><button type="button" data-account-panel-link="orders">Lịch sử đơn hàng</button><button type="button" data-account-panel-link="service">Bảo dưỡng - Sửa chữa</button><button type="button" data-account-panel-link="rental">Thuê pin</button><button type="button" data-account-panel-link="charge">Lịch sử sạc pin</button>
+                <strong>TÀI KHOẢN</strong><button type="button" data-account-panel-link="profile">Thông tin cá nhân</button><button type="button" data-account-panel-link="profile">Yêu cầu hỗ trợ</button><button type="button" data-account-panel-link="profile">Liên hệ</button><button class="account-side-logout" type="button" data-account-logout>Đăng xuất</button>
+              </nav>
+            </aside>
+            <div class="account-main-content">
+              <section class="account-content-panel" data-account-panel="profile"><div class="account-panel-heading"><h1>Thông tin cá nhân</h1><button class="text-button" type="button" data-profile-edit-toggle>Chỉnh sửa thông tin</button></div>
+                <div class="account-info-card" data-profile-view><div class="account-info-row"><strong>Họ và tên</strong><span data-profile-fullname></span></div><div class="account-info-row"><strong>Tài khoản</strong><span data-profile-username></span></div><div class="account-info-row"><strong>Email</strong><span data-profile-email></span></div><div class="account-info-row"><strong>Số điện thoại</strong><span data-profile-phone></span></div></div>
+                <form class="account-info-card account-profile-edit" data-profile-edit hidden><label class="form-control"><span>Họ và tên</span><input name="name" required maxlength="80"></label><label class="form-control"><span>Email</span><input name="email" type="email" required></label><label class="form-control"><span>Số điện thoại</span><input name="phone" type="tel"></label><button class="button button-primary" type="submit">Lưu thay đổi</button><button class="text-button" type="button" data-profile-edit-cancel>Hủy</button><p class="form-message" data-profile-edit-message role="status"></p></form>
+                <div class="account-info-card account-password-row"><strong>Mật khẩu</strong><span>Đổi mật khẩu cần xác minh lại tài khoản.</span></div>
+              </section>
+              <section class="account-content-panel" data-account-panel="orders" hidden><div class="account-panel-heading"><h1>Lịch sử đơn hàng</h1></div><div class="account-subtabs"><button class="is-current" type="button" data-order-kind="vehicles" aria-pressed="true">Xe ô tô - Xe máy điện</button><button type="button" data-order-kind="accessories" aria-pressed="false">Phụ kiện xe</button></div><div data-account-record-list="orders"></div></section>
+              <section class="account-content-panel" data-account-panel="service" hidden><div class="account-panel-heading"><h1>Bảo dưỡng - Sửa chữa</h1></div><div data-account-record-list="service"></div></section>
+              <section class="account-content-panel" data-account-panel="rental" hidden><div class="account-panel-heading"><h1>Thuê pin</h1></div><div data-account-record-list="rental"></div></section>
+              <section class="account-content-panel" data-account-panel="charge" hidden><div class="account-panel-heading"><h1>Lịch sử sạc pin</h1></div><div data-account-record-list="charge"></div></section>
+              <section class="account-content-panel" data-account-panel="cars" hidden><div class="account-panel-heading"><h1>Xe của tôi</h1></div><div data-account-record-list="cars"></div></section>
+            </div>
+          </div>
+        </section>
+      </section>
+    </section>
+
+    <!-- Trang quản trị gồm tám mục điều hành -->
+    <section class="page-view admin-page" id="admin" data-page-view="admin" hidden>
+      <div class="admin-shell" data-admin-root>
+        <aside class="admin-sidebar"><a class="admin-brand" href="#admin"><span class="admin-brand-icon">V</span><span>VINFAST<small>ENTERPRISE PORTAL</small></span></a><nav data-admin-nav aria-label="Các trang quản trị">
+          <button class="is-current" type="button" data-admin-section="overview">Tổng quan vận hành</button><button type="button" data-admin-section="vehicles">Quản lý xe điện &amp; Mẫu xe</button><button type="button" data-admin-section="energy">Trạm sạc &amp; Năng lượng</button><button type="button" data-admin-section="appointments">Lịch lái thử &amp; Showroom</button><button type="button" data-admin-section="customers">Khách hàng &amp; Đơn cọc</button><button type="button" data-admin-section="service">Dịch vụ &amp; Bảo hành pin 10 năm</button><button type="button" data-admin-section="finance">Tài chính &amp; Doanh số</button><button type="button" data-admin-section="settings">Cài đặt hệ thống</button>
+        </nav></aside>
+        <div class="admin-main"><header class="admin-topbar"><span><i class="admin-status-dot"></i>DỮ LIỆU MẪU · LƯU TRÊN THIẾT BỊ</span><div><span data-admin-user>Quản trị viên</span><button type="button" data-account-menu-logout>Đăng xuất</button></div></header><div class="admin-content" data-admin-content></div></div>
+      </div>
+    </section>
+    <!-- Trang đăng ký lái thử -->
+    <section class="page-view test-drive-page" id="test-drive" data-page-view="test-drive" hidden>
+      <div class="test-drive-visual">
+        <div class="image-placeholder" data-test-drive-image>
+          <img src="assets/images/test-drive-car.png" alt="Ô tô VinFast đăng ký lái thử">
+        </div>
+      </div>
+      <section class="test-drive-form-wrap">
+        <form class="test-drive-form" data-test-drive-form novalidate>
+          <div class="section-heading">
+            <p class="eyebrow">VINFAST</p>
+            <h1>Đăng ký lái thử</h1>
+            <p>Để đăng ký lái thử, Quý khách cần cung cấp giấy phép lái xe cho VinFast.</p>
+          </div>
+          <div class="tabs drive-tabs" role="tablist" aria-label="Loại xe đăng ký">
+            <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-drive-type="car">Xe ô tô</button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-drive-type="bike">Xe máy điện</button>
+          </div>
+          <fieldset>
+            <legend>Thông tin khách hàng</legend>
+            <label class="form-control">
+              <span>Họ và tên Quý khách <b>*</b></span>
+              <input name="name" required maxlength="80" autocomplete="name" placeholder="Họ và tên Quý khách">
+            </label>
+            <div class="form-row">
+              <label class="form-control">
+                <span>Số điện thoại <b>*</b></span>
+                <input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="Số điện thoại">
+              </label>
+              <label class="form-control">
+                <span>Email <b>*</b></span>
+                <input name="email" type="email" required autocomplete="email" placeholder="Email">
+              </label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Lựa chọn mẫu xe</legend>
+            <label class="form-control">
+              <span>Mẫu xe <b>*</b></span>
+              <select name="model" required data-drive-model>
+                <option value="">Chọn mẫu xe</option>
+              </select>
+            </label>
+          </fieldset>
+          <fieldset>
+            <legend>Lựa chọn thời gian</legend>
+            <div class="form-row">
+              <label class="form-control">
+                <span>Ngày <b>*</b></span>
+                <input type="date" name="date" required>
+              </label>
+              <label class="form-control">
+                <span>Giờ <b>*</b></span>
+                <input type="time" name="time" required>
+              </label>
+            </div>
+          </fieldset>
+          <label class="consent-row">
+            <input type="checkbox" name="consent" required>
+            <span>Tôi đồng ý cung cấp thông tin để phục vụ việc đăng ký lái thử.</span>
+          </label>
+          <button class="button button-primary" type="submit">Gửi thông tin</button>
+          <p class="form-message" data-drive-message role="status">Thông tin chỉ được kiểm tra và lưu trên trình duyệt, chưa gửi đến VinFast.</p>
+        </form>
+      </section>
+    </section>
+  </main>
+  <footer data-site-footer></footer>
+  <div data-cart-root></div>
+</body>
+</html>
+
+
+
+
+
