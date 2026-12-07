@@ -1,0 +1,74 @@
+/* Dải phụ kiện và banner quảng bá trên trang chủ */
+.home-accessories.section-shell { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; padding-block: clamp(44px, 5vw, 76px); }
+.home-accessories-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; gap: clamp(20px, 2.6vw, 40px); }
+.home-accessory-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 20px; }
+.home-accessory-card { display: grid; align-content: start; gap: 11px; min-width: 0; color: #17212b; text-decoration: none; }
+.home-accessory-image { display: grid; width: 100%; aspect-ratio: 1.34; place-items: center; overflow: hidden; border-radius: 8px; background: #f3f4f5; }
+.home-accessory-image img { display: block; width: 88%; height: 86%; object-fit: contain; transition: transform .25s ease; }
+.home-accessory-card:hover .home-accessory-image img { transform: scale(1.045); }
+.home-accessory-copy { display: grid; gap: 7px; line-height: 1.4; }
+.home-accessory-copy strong { font-size: clamp(.95rem, 1.15vw, 1.2rem); font-weight: 400; }
+.home-accessory-copy > span { color: #71808c; font-size: .92rem; }
+.home-accessory-card:hover .home-accessory-copy > span { color: var(--blue); }
+.home-accessory-promo { display: block; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 9px; background: #111d36; }
+.home-accessory-promo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.home-accessory-promo:hover img { transform: scale(1.025); }
+.footer-newsletter[hidden] { display: none !important; }
+.footer-newsletter { display: grid; min-height: 340px; place-items: center; padding: 48px 20px 38px; color: #fff; background-color: #14233e; background-image: linear-gradient(90deg, rgba(7, 20, 43, .58), rgba(8, 24, 50, .65)), url("../assets/images/pin-car-banner.png"); background-position: center 53%; background-size: cover; text-align: center; }
+.footer-newsletter-content { width: min(700px, 100%); margin-inline: auto; }
+.footer-newsletter-content h2 { margin-bottom: 12px; font-size: 1.45rem; font-weight: 500; }
+.footer-newsletter-content > p:not(.footer-newsletter-privacy):not(.footer-newsletter-message) { margin-bottom: 17px; font-size: 1rem; }
+.footer-newsletter-form { display: flex; width: min(690px, 100%); min-height: 50px; margin: 0 auto; }
+.footer-newsletter-form input { flex: 1 1 auto; min-width: 0; padding: 0 16px; border: 0; border-radius: 0; color: #1d2734; background: #fff; font: inherit; font-size: .86rem; }
+.footer-newsletter-form button { flex: 0 0 205px; border: 0; color: #fff; background: #1769ed; font-size: .82rem; font-weight: 700; letter-spacing: .08em; cursor: pointer; }
+.footer-newsletter-form button:hover { background: #0755d8; }
+.footer-newsletter-privacy { margin: 13px 0 0; color: #f0f3f7; font-size: .73rem; line-height: 1.5; }
+.footer-newsletter-message { min-height: 0; margin: 8px 0 0; color: #fff; font-size: .8rem; }
+@media (max-width: 900px) {
+  .home-accessories-grid { grid-template-columns: 1fr; }
+  .home-accessory-promo { width: min(100%, 720px); justify-self: center; }
+}
+@media (max-width: 600px) {
+  .home-accessories.section-shell { width: calc(100% - 32px); padding-block: 38px; }
+  .home-accessory-links { gap: 19px 12px; }
+  .home-accessory-card { gap: 8px; }
+  .home-accessory-copy strong { font-size: .9rem; }
+  .home-accessory-copy > span { font-size: .82rem; }
+  .footer-newsletter { min-height: 300px; padding: 38px 16px 30px; }
+  .footer-newsletter-content h2 { font-size: 1.25rem; }
+  .footer-newsletter-form { min-height: 46px; }
+  .footer-newsletter-form button { flex-basis: 112px; font-size: .72rem; }
+  .footer-newsletter-privacy { font-size: .68rem; }
+}
+/* Giữ các khu vực chính trên trang chủ theo cùng một nhịp dọc. */
+:root { --home-section-gap: clamp(80px, 8vw, 128px); }
+#home { display: flex; flex-direction: column; gap: var(--home-section-gap); }
+.site-footer.has-home-newsletter { padding-top: var(--home-section-gap); }
+#home > .home-hero { flex: 0 0 auto; }
+#home > .model-showcase,
+#home > .home-bike-showcase,
+#home > .home-accessories { margin-block: 0; padding-block: 0; }
+@media (max-width: 600px) {
+  :root { --home-section-gap: 56px; }
+}
+/* Đồng bộ ảnh xe, dải thông số và khoảng trống theo ảnh mẫu Code14. */
+#home .model-showcase .vehicle-placeholder { height: clamp(260px, 23vw, 340px); }
+#home .model-showcase .vehicle-placeholder > img { width: min(100%, 760px); }
+#home .vehicle-placeholder::before { background: linear-gradient(180deg, #e7e8ea 0%, #f0f1f2 42%, #fff 100%); }
+#home .vehicle-spec-bar { grid-template-columns: minmax(120px, .9fr) minmax(120px, .9fr) minmax(190px, 1.2fr) minmax(340px, 1.8fr); gap: 12px 18px; padding: 4px 12px 8px; }
+#home .bike-showcase-image::before { background: linear-gradient(180deg, #dedfe1 0%, #e9eaeb 40%, #f4f5f6 78%, #fff 100%); }
+#home .bike-spec-bar { grid-template-columns: minmax(140px, .95fr) minmax(190px, 1.2fr) minmax(150px, 1fr) minmax(340px, 1.8fr); gap: 12px 18px; padding: 4px 12px 0; }
+#home .vehicle-spec strong, #home .bike-spec strong { font-size: clamp(1rem, 1.45vw, 1.5rem); }
+#home .vehicle-spec > span, #home .bike-spec > span { font-size: .78rem; }
+#home .vehicle-price-action .button, #home .bike-price-action .button { min-width: 140px; }
+@media (max-width: 900px) {
+  #home .vehicle-spec-bar, #home .bike-spec-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #home .vehicle-price-action, #home .bike-price-action { grid-column: 1 / -1; justify-content: center; }
+}
+@media (max-width: 640px) {
+  #home .model-showcase .vehicle-placeholder { height: clamp(190px, 52vw, 260px); }
+  #home .model-showcase .vehicle-placeholder > img { width: min(100%, 620px); }
+  #home .vehicle-spec-bar, #home .bike-spec-bar { padding-inline: 0; gap: 12px 10px; }
+}
+.cart-checkout-button { width: 100%; margin-top: 10px; }
+.cart-checkout-message { min-height: 0; margin: 8px 0 0; color: #236b43; font-size: .8rem; }

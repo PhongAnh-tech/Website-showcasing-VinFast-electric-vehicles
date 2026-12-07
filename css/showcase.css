@@ -1,0 +1,36 @@
+﻿/* Bố cục gọn và căn giữa cho khu trưng bày xe dưới banner */
+.model-showcase { padding-block: clamp(28px, 3vw, 46px) 26px; }
+.model-showcase > .tabs { width: min(360px, 100%); margin-bottom: 12px; }
+.model-showcase > .tabs .tab-button { min-height: 43px; }
+.model-showcase > .model-picker { justify-content: center; margin-bottom: 3px; }
+.model-showcase .model-picker-items { width: min(1120px, 100%); justify-content: center; gap: clamp(16px, 3.5vw, 54px); margin-inline: auto; }
+.model-showcase .model-option { flex: 1 1 0; min-width: 0; padding: 8px 6px; text-align: center; }
+.model-showcase .featured-model { gap: 8px; }
+.model-showcase .vehicle-placeholder { display: flex; height: clamp(290px, 25vw, 370px); min-height: 0; align-items: center; justify-content: center; }
+.model-showcase .vehicle-placeholder > img { width: min(100%, 840px); height: auto; object-fit: contain; }
+.model-showcase .vehicle-spec-bar { gap: 14px 20px; padding: 6px 12px 10px; }
+.home-bike-showcase { padding-block: 14px 24px; }
+.home-bike-showcase .bike-category-tabs { width: min(400px, 100%); margin: 0 auto 12px; }
+.home-bike-showcase .bike-category-tabs .tab-button { min-height: 43px; }
+.home-bike-showcase .bike-model-picker { justify-content: center; margin-bottom: 3px; }
+.home-bike-showcase .bike-model-picker .model-picker-items { width: min(1120px, 100%); justify-content: center; gap: clamp(12px, 2.8vw, 42px); margin-inline: auto; }
+.home-bike-showcase .bike-model-picker .model-option { flex: 1 1 0; min-width: 0; padding: 8px 5px; text-align: center; }
+.home-bike-showcase .bike-showcase-image { display: flex; height: clamp(250px, 22vw, 310px); min-height: 0; align-items: center; justify-content: center; }
+.home-bike-showcase .bike-showcase-image > img { width: min(100%, 680px); height: 100%; object-fit: contain; }
+.home-bike-showcase .bike-spec-bar { gap: 14px; padding: 8px 12px 0; }
+@media (max-width: 900px) {
+  .model-showcase .vehicle-placeholder { height: clamp(250px, 34vw, 330px); }
+  .home-bike-showcase .bike-showcase-image { height: clamp(230px, 29vw, 280px); }
+}
+@media (max-width: 640px) {
+  .model-showcase { padding-block: 24px 30px; }
+  .model-showcase > .tabs, .home-bike-showcase .bike-category-tabs { width: min(100%, 380px); }
+  .model-showcase .model-picker-items, .home-bike-showcase .bike-model-picker .model-picker-items { width: 100%; justify-content: flex-start; gap: 8px; }
+  .model-showcase .model-option, .home-bike-showcase .bike-model-picker .model-option { flex: 0 0 auto; padding: 8px 10px; }
+  .model-showcase .vehicle-placeholder { height: clamp(190px, 60vw, 260px); }
+  .model-showcase .vehicle-spec-bar, .home-bike-showcase .bike-spec-bar { gap: 12px 10px; padding-inline: 0; }
+  .home-bike-showcase { padding: 14px 16px 24px; }
+  .home-bike-showcase .bike-showcase-image { height: 250px; }
+  .home-bike-showcase .bike-showcase-image > img { width: min(100%, 440px); }
+}
+

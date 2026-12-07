@@ -1,0 +1,639 @@
+/* Quy tắc bố cục thích ứng theo kích thước màn hình */
+
+/* Màn hình nhỏ hơn 1200px */
+@media (max-width: 1200px) {
+
+  .header-inner {
+    gap: 14px;
+    width: calc(100% - 32px);
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 75px;
+    right: 0;
+    left: 0;
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding: 8px 20px 15px;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+    box-shadow: 0 12px 18px #1112;
+  }
+
+  .primary-nav.is-open {
+    display: grid;
+  }
+
+  .primary-nav a {
+    padding: 11px 8px;
+    font-size: .86rem;
+  }
+
+  .header-actions {
+    gap: 7px;
+    margin-left: auto;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .catalog-layout {
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .accessory-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-content {
+    grid-template-columns: minmax(0, 1.5fr) minmax(170px, .8fr) minmax(230px, .9fr);
+    gap: 28px;
+  }
+}
+
+/* Máy tính bảng và màn hình nhỏ */
+@media (max-width: 900px) {
+
+  .site-header {
+    height: 68px;
+  }
+
+  .header-inner {
+    width: calc(100% - 28px);
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: 67px;
+    right: 0;
+    left: 0;
+    display: none;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 20px 15px;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+    box-shadow: 0 12px 18px #1112;
+  }
+
+  .primary-nav.is-open {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .primary-nav a {
+    display: block;
+    padding: 11px 8px;
+  }
+
+  .header-actions {
+    margin-left: auto;
+  }
+
+  .header-account {
+    padding: 7px 4px;
+    font-size: .83rem;
+  }
+
+  .header-drive {
+    min-height: 38px;
+    padding: 7px 11px;
+    font-size: .78rem;
+  }
+
+  .section-shell {
+    width: min(var(--content), calc(100% - 40px));
+  }
+
+  .home-hero {
+    min-height: 58vw;
+  }
+
+  .featured-model {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .vehicle-placeholder {
+    min-height: 42vw;
+  }
+
+  .vehicle-spec-bar,
+  .bike-spec-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .vehicle-price-action,
+  .bike-price-action {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+  }
+
+  .bike-showcase-image {
+    min-height: 42vw;
+  }
+
+  .service-overview {
+    padding: 34px 20px 46px;
+  }
+
+  .service-cards {
+    gap: 9px;
+  }
+
+  .service-card {
+    min-height: 260px;
+    padding: 12px 8px;
+  }
+
+  .catalog-layout {
+    grid-template-columns: 190px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .catalog-sidebar {
+    top: 85px;
+    padding-right: 13px;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px 18px;
+  }
+
+  .bike-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .accessory-intro {
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .accessory-banner {
+    min-height: 0;
+    padding: 0;
+  }
+
+  .service-cards {
+    gap: 9px;
+  }
+
+  .service-card {
+    min-height: 360px;
+    padding: 9px;
+  }
+
+  .test-drive-page {
+    grid-template-columns: .8fr 1.2fr;
+  }
+
+  .test-drive-form-wrap {
+    padding: 26px 20px;
+  }
+
+  .test-drive-form {
+    padding: 24px;
+  }
+}
+
+/* Điện thoại */
+@media (max-width: 640px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  .section-shell {
+    width: calc(100% - 32px);
+  }
+
+  .header-inner {
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 5px;
+  }
+
+  .header-actions {
+    gap: 4px;
+  }
+
+  .header-account {
+    font-size: .78rem;
+  }
+
+  .header-drive {
+    min-height: 34px;
+    padding: 6px 8px;
+    font-size: .7rem;
+  }
+
+  .menu-toggle {
+    width: 35px;
+    padding: 0;
+  }
+
+  .primary-nav.is-open {
+    grid-template-columns: 1fr;
+    max-height: calc(100vh - 68px);
+    overflow: auto;
+  }
+
+  .home-hero {
+    min-height: 460px;
+  }
+
+  .model-showcase {
+    padding-block: 28px 46px;
+    padding-top: 36px;
+  }
+
+  .tabs {
+    margin-bottom: 18px;
+  }
+
+  .model-picker {
+    gap: 5px;
+  }
+
+  .model-picker-items {
+    justify-content: flex-start;
+  }
+
+  .vehicle-placeholder {
+    min-height: 220px;
+  }
+
+  .vehicle-spec-bar,
+  .bike-spec-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 10px;
+    padding: 8px 0 0;
+  }
+
+  .vehicle-name-block,
+  .bike-name-block {
+    grid-column: 1 / -1;
+  }
+
+  .vehicle-price-action,
+  .bike-price-action {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .vehicle-price,
+  .bike-price {
+    flex: 1;
+    min-width: 0;
+    justify-content: center;
+    padding-inline: 8px;
+    font-size: .76rem;
+    white-space: normal;
+  }
+
+  .vehicle-price-action .button,
+  .bike-price-action .button {
+    min-width: 110px;
+    flex: 1;
+  }
+
+  .home-bike-showcase {
+    padding: 22px 16px 34px;
+  }
+
+  .bike-showcase-image {
+    min-height: 250px;
+  }
+
+  .bike-showcase-image > img {
+    width: 100%;
+  }
+
+  .story-hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .story-copy {
+    justify-self: stretch;
+    padding: 45px 24px;
+  }
+
+  .story-image {
+    min-height: 270px;
+    background: transparent;
+  }
+
+  .catalog-layout {
+    display: block;
+    padding-block: 22px 50px;
+  }
+
+  .catalog-sidebar {
+    position: static;
+    min-height: 0;
+    margin-bottom: 23px;
+    padding: 0 0 15px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .catalog-sidebar h2 {
+    margin-bottom: 9px;
+  }
+
+  .catalog-sidebar h3, .sidebar-divider, .sidebar-note {
+    display: none;
+  }
+
+  .side-links {
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .side-links a, .side-links button {
+    width: auto;
+    flex: 0 0 auto;
+    padding: 8px 12px;
+    background: #f4f6f7;
+  }
+
+  .support-link {
+    display: none;
+  }
+
+  .catalog-heading {
+    display: grid;
+    gap: 13px;
+  }
+
+  .search-field {
+    width: 100%;
+  }
+
+  .catalog-toolbar {
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: .84rem;
+  }
+
+  .catalog-toolbar label {
+    gap: 6px;
+  }
+
+  .catalog-toolbar select {
+    min-width: 120px;
+    max-width: 155px;
+    padding: 8px;
+  }
+
+  .vehicle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 12px;
+  }
+
+  .vehicle-grid .product-name {
+    font-size: .9rem;
+  }
+
+  .vehicle-grid .product-description {
+    min-height: 43px;
+    font-size: .72rem;
+  }
+
+  .bike-grid {
+    gap: 18px 12px;
+  }
+
+  .accessory-intro {
+    display: flex;
+    width: 100%;
+    flex-direction: column-reverse;
+    gap: 0;
+    padding: 0 0 22px;
+  }
+
+  .category-box {
+    width: calc(100% - 32px);
+    margin: 16px auto 0;
+  }
+
+  .category-box h1 {
+    font-size: 1.08rem;
+  }
+
+  .accessory-banner {
+    width: 100%;
+  }
+
+  .accessory-toolbar {
+    align-items: center;
+  }
+
+  .accessory-toolbar .category-select {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .accessory-toolbar .category-select select {
+    width: 60%;
+    max-width: none;
+  }
+
+  .accessory-toolbar .search-field {
+    width: 100%;
+  }
+
+  .accessory-toolbar > label:not(.category-select):not(.search-field) {
+    flex: 1;
+  }
+
+  .accessory-toolbar > p {
+    flex: 1;
+    text-align: right;
+  }
+
+  .accessory-toolbar .cart-open {
+    min-width: 66px;
+    padding-inline: 8px;
+  }
+
+  .accessory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+
+  .accessory-grid .product-copy {
+    padding-inline: 2px;
+  }
+
+  .accessory-grid .product-name {
+    min-height: 54px;
+    font-size: .86rem;
+  }
+
+  .product-price {
+    font-size: .98rem;
+  }
+
+  .service-overview {
+    padding: 28px 16px 38px;
+  }
+
+  .service-heading {
+    margin-bottom: 22px;
+  }
+
+  .service-heading > p {
+    font-size: .86rem;
+  }
+
+  .service-policies {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .service-cards {
+    grid-template-columns: 1fr;
+    width: min(430px, 100%);
+  }
+
+  .service-card {
+    min-height: 310px;
+  }
+
+  .charging-choices {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding-block: 30px;
+  }
+
+  .charging-card .image-placeholder {
+    min-height: 200px;
+  }
+
+  .energy-hero {
+    min-height: 540px;
+  }
+
+  .energy-copy {
+    padding-bottom: 145px;
+  }
+
+  .energy-solutions {
+    right: 12px;
+    left: 12px;
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .energy-solutions a {
+    padding: 9px 4px;
+    font-size: .78rem;
+  }
+
+  .energy-details {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-block: 35px 55px;
+  }
+
+  .energy-details article {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .energy-details .image-placeholder {
+    width: 120px;
+    aspect-ratio: 1;
+    margin: 0;
+  }
+
+  .energy-details h2 {
+    font-size: .95rem;
+  }
+
+  .account-page {
+    min-height: 580px;
+    padding-block: 45px 65px;
+  }
+
+  .test-drive-page {
+    display: block;
+  }
+
+  .test-drive-visual {
+    position: relative;
+    top: auto;
+    height: 250px;
+    min-height: 0;
+  }
+
+  .test-drive-visual .image-placeholder {
+    height: 82%;
+  }
+
+  .test-drive-form-wrap {
+    padding: 16px;
+  }
+
+  .test-drive-form {
+    padding: 21px 16px;
+  }
+
+  .test-drive-form .section-heading h1 {
+    font-size: 1.8rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    width: calc(100% - 32px);
+  }
+
+  .footer-company {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    width: calc(100% - 32px);
+    margin-top: 22px;
+  }
+
+  .footer-links {
+    gap: 10px 15px;
+  }
+
+  .footer-copyright {
+    text-align: left;
+  }
+
+  .cart-drawer {
+    padding: 17px;
+  }
+}
