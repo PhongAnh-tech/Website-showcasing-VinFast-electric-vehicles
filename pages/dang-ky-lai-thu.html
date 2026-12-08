@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VinFast - Đăng ký lái thử">
+  <title>Đăng ký lái thử | VinFast</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/account-admin.css">
+  <link rel="stylesheet" href="../css/showcase.css">
+  <link rel="stylesheet" href="../css/home-extras.css">
+  <script defer src="../js/products.js"></script>
+  <script defer src="../js/vehicle-details.js"></script>
+  <script defer src="../js/cart.js"></script>
+  <script defer src="../js/filters.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/account.js"></script>
+  <script defer src="../js/admin.js"></script>
+</head>
+<body data-page="test-drive">
+  <header data-site-header></header>
+  <main>
+<section class="page-view test-drive-page" id="test-drive" data-page-view="test-drive">
+      <div class="test-drive-visual">
+        <div class="image-placeholder" data-test-drive-image>
+          <img src="../assets/images/test-drive-car.png" alt="Ô tô VinFast đăng ký lái thử">
+        </div>
+      </div>
+      <section class="test-drive-form-wrap">
+        <form class="test-drive-form" data-test-drive-form novalidate>
+          <div class="section-heading">
+            <p class="eyebrow">VINFAST</p>
+            <h1>Đăng ký lái thử</h1>
+            <p>Để đăng ký lái thử, Quý khách cần cung cấp giấy phép lái xe cho VinFast.</p>
+          </div>
+          <div class="tabs drive-tabs" role="tablist" aria-label="Loại xe đăng ký">
+            <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-drive-type="car">Xe ô tô</button>
+            <button class="tab-button" type="button" role="tab" aria-selected="false" data-drive-type="bike">Xe máy điện</button>
+          </div>
+          <fieldset>
+            <legend>Thông tin khách hàng</legend>
+            <label class="form-control">
+              <span>Họ và tên Quý khách <b>*</b></span>
+              <input name="name" required maxlength="80" autocomplete="name" placeholder="Họ và tên Quý khách">
+            </label>
+            <div class="form-row">
+              <label class="form-control">
+                <span>Số điện thoại <b>*</b></span>
+                <input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="Số điện thoại">
+              </label>
+              <label class="form-control">
+                <span>Email <b>*</b></span>
+                <input name="email" type="email" required autocomplete="email" placeholder="Email">
+              </label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Lựa chọn mẫu xe</legend>
+            <label class="form-control">
+              <span>Mẫu xe <b>*</b></span>
+              <select name="model" required data-drive-model>
+                <option value="">Chọn mẫu xe</option>
+              </select>
+            </label>
+          </fieldset>
+          <fieldset>
+            <legend>Lựa chọn thời gian</legend>
+            <div class="form-row">
+              <label class="form-control">
+                <span>Ngày <b>*</b></span>
+                <input type="date" name="date" required>
+              </label>
+              <label class="form-control">
+                <span>Giờ <b>*</b></span>
+                <input type="time" name="time" required>
+              </label>
+            </div>
+          </fieldset>
+          <label class="consent-row">
+            <input type="checkbox" name="consent" required>
+            <span>Tôi đồng ý cung cấp thông tin để phục vụ việc đăng ký lái thử.</span>
+          </label>
+          <button class="button button-primary" type="submit">Gửi thông tin</button>
+          <p class="form-message" data-drive-message role="status">Thông tin chỉ được kiểm tra và lưu trên trình duyệt, chưa gửi đến VinFast.</p>
+        </form>
+      </section>
+    </section>
+  </main>
+  <footer data-site-footer></footer>
+  <div data-cart-root></div>
+</body>
+</html>

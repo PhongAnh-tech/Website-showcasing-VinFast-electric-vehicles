@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VinFast - Trang chủ">
+  <title>Trang chủ | VinFast</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/account-admin.css">
+  <link rel="stylesheet" href="../css/showcase.css">
+  <link rel="stylesheet" href="../css/home-extras.css">
+  <script defer src="../js/products.js"></script>
+  <script defer src="../js/vehicle-details.js"></script>
+  <script defer src="../js/cart.js"></script>
+  <script defer src="../js/filters.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/account.js"></script>
+  <script defer src="../js/admin.js"></script>
+</head>
+<body data-page="home">
+  <header data-site-header></header>
+  <main>
+<section class="page-view" id="home" data-page-view="home">
+      <section class="home-hero">
+        <div class="hero-placeholder">
+          <img class="home-hero-image" data-home-banner src="../assets/images/home-banner-01.png" alt="Banner VinFast - Chất của người dẫn đầu">
+          <div class="hero-slide-controls" aria-label="Điều khiển banner">
+            <button class="hero-slide-button" type="button" data-banner-previous aria-label="Banner trước">‹</button>
+            <button class="hero-slide-button" type="button" data-banner-next aria-label="Banner tiếp theo">›</button>
+          </div>
+        </div>
+      </section>
+      <section class="model-showcase section-shell" aria-labelledby="home-model-heading">
+        <div class="tabs" role="tablist" aria-label="Loại xe">
+          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-model-group="personal">Xe cá nhân</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-model-group="service">Xe dịch vụ</button>
+        </div>
+        <div class="model-picker" aria-label="Chọn mẫu xe">
+          <div class="model-picker-items" data-model-list></div>
+        </div>
+        <div class="featured-model">
+          <div class="image-placeholder vehicle-placeholder" data-featured-image>
+            <img data-featured-vehicle src="../assets/images/car-vf-wild.png" alt="Ô tô điện VF Wild">
+            <button class="showcase-arrow showcase-arrow-previous" type="button" data-model-prev aria-label="Mẫu xe trước">‹</button>
+            <button class="showcase-arrow showcase-arrow-next" type="button" data-model-next aria-label="Mẫu xe tiếp theo">›</button>
+          </div>
+          <h1 id="home-model-heading" class="visually-hidden" data-featured-name>VF WILD</h1>
+          <div class="vehicle-spec-bar">
+            <div class="vehicle-spec">
+              <strong data-featured-type>Bán tải điện</strong>
+              <span>Dòng xe</span>
+            </div>
+            <div class="vehicle-spec">
+              <strong data-featured-seats>5 chỗ</strong>
+              <span>Số chỗ ngồi</span>
+            </div>
+            <div class="vehicle-spec">
+              <strong data-featured-range>~1.000 km (NEDC)</strong>
+              <span data-featured-range-label>Di chuyển</span>
+            </div>
+            <div class="vehicle-price-action">
+              <span class="vehicle-price"><span class="price-dot" aria-hidden="true"></span><span>Giá niêm yết <strong data-featured-price>860 triệu đồng</strong></span></span>
+              <a class="button button-primary" href="danh-muc-o-to.html">Xem chi tiết</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-bike-showcase" aria-labelledby="home-bike-heading">
+        <h2 id="home-bike-heading" class="visually-hidden" data-home-bike-name>Viper</h2>
+        <div class="tabs bike-category-tabs" role="tablist" aria-label="Phân khúc xe máy điện">
+          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-bike-group="premium">Cao cấp</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-bike-group="mid">Trung cấp</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-bike-group="popular">Phổ thông</button>
+        </div>
+        <div class="model-picker bike-model-picker" aria-label="Chọn mẫu xe máy điện">
+          <div class="model-picker-items" data-bike-model-list role="tablist" aria-label="Mẫu xe máy điện"></div>
+        </div>
+        <div class="featured-bike">
+          <div class="image-placeholder bike-showcase-image">
+            <img data-home-bike-image src="../assets/images/bike-viper.png" alt="Xe máy điện Viper">
+            <button class="showcase-arrow showcase-arrow-previous" type="button" data-bike-prev aria-label="Mẫu xe máy điện trước">‹</button>
+            <button class="showcase-arrow showcase-arrow-next" type="button" data-bike-next aria-label="Mẫu xe máy điện tiếp theo">›</button>
+          </div>
+          <div class="bike-spec-bar">
+              <div class="bike-spec">
+              <strong><span data-home-bike-speed>70</span> <small data-home-bike-speed-unit>km/h</small></strong>
+              <span>Tốc độ tối đa</span>
+            </div>
+            <div class="bike-spec">
+              <strong data-home-bike-range>~156 km/lần sạc</strong>
+              <span>Quãng đường 1 lần sạc</span>
+            </div>
+            <div class="bike-spec">
+              <strong><span data-home-bike-extra>35</span> <small data-home-bike-extra-unit>lít</small></strong>
+              <span data-home-bike-extra-label>Công suất tối đa</span>
+            </div>
+            <div class="bike-price-action">
+              <span class="bike-price">
+                <span class="price-dot" aria-hidden="true"></span>
+                <span>Giá niêm yết <strong data-home-bike-price>35 triệu đồng</strong></span>
+              </span>
+              <a class="button button-primary" href="danh-muc-xe-may-dien.html">Xem chi tiết</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-accessories section-shell" aria-labelledby="home-accessories-title">
+        <h2 class="visually-hidden" id="home-accessories-title">Phụ kiện VinFast nổi bật</h2>
+        <div class="home-accessories-grid">
+          <div class="home-accessory-links">
+            <a class="home-accessory-card" href="phu-kien.html"><span class="home-accessory-image"><img src="../assets/images/accessory-vf9-battery-cover.png" alt="" loading="lazy"></span><span class="home-accessory-copy"><strong>Tấm che pin cao áp</strong><span>Xem thêm</span></span></a>
+            <a class="home-accessory-card" href="phu-kien.html"><span class="home-accessory-image"><img src="../assets/images/accessory-vf9-robot.png" alt="" loading="lazy"></span><span class="home-accessory-copy"><strong>Bộ Xếp Hình Robot VinFast VF 9</strong><span>Xem thêm</span></span></a>
+            <a class="home-accessory-card" href="phu-kien.html"><span class="home-accessory-image"><img src="../assets/images/accessory-umbrella-black.png" alt="" loading="lazy"></span><span class="home-accessory-copy"><strong>Ô cao cấp</strong><span>Xem thêm</span></span></a>
+            <a class="home-accessory-card" href="phu-kien.html"><span class="home-accessory-image"><img src="../assets/images/accessory-home-charger-3kw.png" alt="" loading="lazy"></span><span class="home-accessory-copy"><strong>Sạc tại nhà 3KW</strong><span>Xem thêm</span></span></a>
+          </div>
+          <a class="home-accessory-promo" href="danh-muc-o-to.html" aria-label="Khám phá ưu đãi Smart Connect">
+            <img src="../assets/images/home-accessory-promo.png" alt="Ưu đãi Smart Connect 6 tháng dành cho chủ xe VinFast" loading="lazy">
+          </a>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer data-site-footer></footer>
+  <div data-cart-root></div>
+</body>
+</html>

@@ -1,6 +1,8 @@
 (function () {
   "use strict";
 
+  function assetPath(path) { return window.siteAsset ? window.siteAsset(path) : "../" + path; }
+
   function money(value) {
     return new Intl.NumberFormat("vi-VN").format(value) + " VNĐ";
   }
@@ -21,7 +23,7 @@
     image.className = "product-image";
     if (product.image) {
       var productImage = document.createElement("img");
-      productImage.src = "assets/images/" + product.image;
+      productImage.src = assetPath("assets/images/" + product.image);
       productImage.alt = product.name;
       image.append(productImage);
     } else {
@@ -223,7 +225,7 @@
           imageWrap.className = "car-detail-main-image-wrap";
           var image = document.createElement("img");
           image.className = "car-detail-main-image";
-          image.src = "assets/images/" + product.image;
+          image.src = assetPath("assets/images/" + product.image);
           image.alt = product.name;
           imageWrap.append(image);
           gallery.append(imageWrap);
@@ -249,7 +251,7 @@
           }).join("");
           detailContent.innerHTML =
             '<article class="car-banner-detail">' +
-              '<img src="' + detail.banner + '" alt="Banner ' + product.name + '">' +
+              '<img src="' + assetPath(detail.banner) + '" alt="Banner ' + product.name + '">' +
               '<h1>Thông số ' + product.name + '</h1>' +
               '<div class="car-banner-specs-grid">' + bannerSpecs + '</div>' +
             '</article>';
@@ -259,7 +261,7 @@
         var colors = detail.colors || [];
         var thumbnails = colors.map(function (colorId, index) {
           var color = carColorInfo[colorId];
-          var image = "assets/images/car-" + product.id + "-color-" + colorId + ".png";
+          var image = assetPath("assets/images/car-" + product.id + "-color-" + colorId + ".png");
           var active = index === 0;
           return '<button type="button" class="car-detail-thumbnail' +
             (active ? " is-active" : "") + '" data-car-color="' + colorId +
@@ -269,7 +271,7 @@
         }).join("");
         var swatches = colors.map(function (colorId, index) {
           var color = carColorInfo[colorId];
-          var image = "assets/images/car-" + product.id + "-color-" + colorId + ".png";
+          var image = assetPath("assets/images/car-" + product.id + "-color-" + colorId + ".png");
           var active = index === 0;
           return '<button type="button" class="car-detail-color-option' +
             (active ? " is-active" : "") + '" data-car-color="' + colorId +
@@ -285,7 +287,7 @@
         var firstColorId = colors[0];
         var firstColor = carColorInfo[firstColorId] || { label: "" };
         var firstImage = firstColorId
-          ? "assets/images/car-" + product.id + "-color-" + firstColorId + ".png"
+          ? assetPath("assets/images/car-" + product.id + "-color-" + firstColorId + ".png")
           : "";
         var priceMarkup = detail.price
           ? '<div class="car-detail-price"><span>Giá xe kèm pin</span><strong>' +
@@ -306,7 +308,7 @@
               '<p>Các thông tin sản phẩm có thể thay đổi mà không cần báo trước.</p>' +
               '<div class="car-technical-body">' +
                 '<div class="car-tech-spec-grid">' + fullSpecs + '</div>' +
-                '<img src="' + detail.specImage + '" alt="Ảnh xe ' + product.name + '">' +
+                '<img src="' + assetPath(detail.specImage) + '" alt="Ảnh xe ' + product.name + '">' +
               '</div>' +
               '<a class="button button-outline car-detail-order" href="' +
                 carMailLink(product) + '">ĐẶT NGAY</a>' +
@@ -431,7 +433,7 @@
           imageWrap.className = "car-detail-main-image-wrap";
           var image = document.createElement("img");
           image.className = "car-detail-main-image";
-          image.src = "assets/images/" + product.image;
+          image.src = assetPath("assets/images/" + product.image);
           image.alt = product.name;
           imageWrap.append(image);
           gallery.append(imageWrap);
@@ -451,7 +453,7 @@
           return;
         }        var thumbnails = detail.colors.map(function (colorId, index) {
           var color = carColorInfo[colorId];
-          var image = "assets/images/bike-" + product.id + "-color-" + colorId + ".png";
+          var image = assetPath("assets/images/bike-" + product.id + "-color-" + colorId + ".png");
           var active = index === 0;
           return '<button type="button" class="car-detail-thumbnail' +
             (active ? " is-active" : "") + '" data-bike-color="' + colorId +
@@ -461,7 +463,7 @@
         }).join("");
         var swatches = detail.colors.map(function (colorId, index) {
           var color = carColorInfo[colorId];
-          var image = "assets/images/bike-" + product.id + "-color-" + colorId + ".png";
+          var image = assetPath("assets/images/bike-" + product.id + "-color-" + colorId + ".png");
           var active = index === 0;
           return '<button type="button" class="car-detail-color-option' +
             (active ? " is-active" : "") + '" data-bike-color="' + colorId +
@@ -476,7 +478,7 @@
         }).join("");
         var firstColorId = detail.colors[0];
         var firstColor = carColorInfo[firstColorId];
-        var firstImage = "assets/images/bike-" + product.id + "-color-" + firstColorId + ".png";
+        var firstImage = assetPath("assets/images/bike-" + product.id + "-color-" + firstColorId + ".png");
         var battery = detail.batteryChoice
           ? '<section class="car-detail-option bike-battery-choice">' +
               '<h2>Chọn dịch vụ Pin và Sạc</h2>' +

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VinFast - Tài khoản">
+  <title>Tài khoản | VinFast</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/account-admin.css">
+  <link rel="stylesheet" href="../css/showcase.css">
+  <link rel="stylesheet" href="../css/home-extras.css">
+  <script defer src="../js/products.js"></script>
+  <script defer src="../js/vehicle-details.js"></script>
+  <script defer src="../js/cart.js"></script>
+  <script defer src="../js/filters.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/account.js"></script>
+  <script defer src="../js/admin.js"></script>
+</head>
+<body data-page="account">
+  <header data-site-header></header>
+  <main>
+<section class="page-view account-page" id="account" data-page-view="account">
+      <section class="account-panel">
+        <div data-account-signed-out>
+          <form class="account-form" data-login-form novalidate>
+            <h1>Đăng nhập</h1>
+            <label class="form-control"><span class="visually-hidden">Tài khoản hoặc email</span><input type="text" name="identifier" autocomplete="username" placeholder="Tài khoản hoặc email" required></label>
+            <label class="form-control password-control"><span class="visually-hidden">Mật khẩu</span><input type="password" name="password" autocomplete="current-password" placeholder="Mật khẩu" required><button type="button" data-toggle-password aria-label="Hiện mật khẩu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg></button></label>
+            <div class="account-options"><label><input type="checkbox" name="remember"> Ghi nhớ tài khoản</label><button type="button" class="text-button" data-account-help>Quên mật khẩu?</button></div>
+            <button class="button account-submit" type="submit" disabled>Đăng nhập</button>
+            <p class="form-message" data-login-message role="status"></p>
+
+            <div class="account-register"><p>Chưa có tài khoản?</p><button class="button button-outline" type="button" data-show-register>Đăng ký tài khoản</button></div>
+          </form>
+          <form class="account-form" data-register-form hidden novalidate>
+            <h1>Đăng ký tài khoản</h1>
+            <label class="form-control"><span class="visually-hidden">Họ và tên</span><input name="name" autocomplete="name" placeholder="Họ và tên" required maxlength="80"></label>
+            <label class="form-control"><span class="visually-hidden">Email</span><input name="email" type="email" autocomplete="email" placeholder="Email" required></label>
+            <label class="form-control"><span class="visually-hidden">Số điện thoại</span><input name="phone" type="tel" autocomplete="tel" placeholder="Số điện thoại"></label>
+            <label class="form-control"><span class="visually-hidden">Mật khẩu</span><input name="password" type="password" autocomplete="new-password" placeholder="Mật khẩu (ít nhất 8 ký tự)" required minlength="8"></label>
+            <div class="password-rules"><b>Mật khẩu bao gồm</b><span>✓ Ít nhất 8 ký tự</span><span>✓ Chữ hoa và chữ thường</span><span>✓ Ít nhất 1 số</span></div>
+            <label class="form-control"><span class="visually-hidden">Nhập lại mật khẩu</span><input name="passwordConfirm" type="password" autocomplete="new-password" placeholder="Nhập lại mật khẩu" required minlength="8"></label>
+            <label class="consent-row account-consent"><input name="terms" type="checkbox" required><span>Tôi đồng ý với Điều khoản và Điều kiện.</span></label>
+            <label class="consent-row account-consent"><input name="marketing" type="checkbox"><span>Đăng ký nhận thông tin khuyến mãi và dịch vụ.</span></label>
+            <label class="consent-row account-consent"><input name="privacy" type="checkbox" required><span>Tôi đồng ý với Chính sách Bảo vệ Dữ liệu cá nhân.</span></label>
+            <button class="button account-submit" type="submit" disabled>Đăng ký</button><p class="form-message" data-register-message role="status"></p>
+            <button class="text-button account-back" type="button" data-show-login>Đã có tài khoản? Đăng nhập</button>
+          </form>
+        </div>
+        <section class="account-profile" data-account-profile hidden>
+          <div class="account-workspace">
+            <aside class="account-sidebar">
+              <section class="account-sidebar-card account-welcome-card"><span class="account-avatar-large" data-profile-avatar>V</span><div><small>Xin chào,</small><strong data-profile-name></strong></div></section>
+              <section class="account-sidebar-card vinclub-card"><strong>VinClub</strong><p>Liên kết tài khoản để nhận thông tin và ưu đãi dành cho khách hàng.</p><a href="gioi-thieu.html">Tìm hiểu thêm</a></section>
+              <nav class="account-side-nav" aria-label="Khu vực tài khoản">
+                <strong>THÔNG TIN XE</strong><button type="button" data-account-panel-link="cars">Xe của tôi</button>
+                <strong>ĐẶT HÀNG VÀ DỊCH VỤ</strong><button type="button" data-account-panel-link="orders">Lịch sử đơn hàng</button><button type="button" data-account-panel-link="service">Bảo dưỡng - Sửa chữa</button><button type="button" data-account-panel-link="rental">Thuê pin</button><button type="button" data-account-panel-link="charge">Lịch sử sạc pin</button>
+                <strong>TÀI KHOẢN</strong><button type="button" data-account-panel-link="profile">Thông tin cá nhân</button><button type="button" data-account-panel-link="profile">Yêu cầu hỗ trợ</button><button type="button" data-account-panel-link="profile">Liên hệ</button><button class="account-side-logout" type="button" data-account-logout>Đăng xuất</button>
+              </nav>
+            </aside>
+            <div class="account-main-content">
+              <section class="account-content-panel" data-account-panel="profile"><div class="account-panel-heading"><h1>Thông tin cá nhân</h1><button class="text-button" type="button" data-profile-edit-toggle>Chỉnh sửa thông tin</button></div>
+                <div class="account-info-card" data-profile-view><div class="account-info-row"><strong>Họ và tên</strong><span data-profile-fullname></span></div><div class="account-info-row"><strong>Tài khoản</strong><span data-profile-username></span></div><div class="account-info-row"><strong>Email</strong><span data-profile-email></span></div><div class="account-info-row"><strong>Số điện thoại</strong><span data-profile-phone></span></div></div>
+                <form class="account-info-card account-profile-edit" data-profile-edit hidden><label class="form-control"><span>Họ và tên</span><input name="name" required maxlength="80"></label><label class="form-control"><span>Email</span><input name="email" type="email" required></label><label class="form-control"><span>Số điện thoại</span><input name="phone" type="tel"></label><button class="button button-primary" type="submit">Lưu thay đổi</button><button class="text-button" type="button" data-profile-edit-cancel>Hủy</button><p class="form-message" data-profile-edit-message role="status"></p></form>
+                <div class="account-info-card account-password-row"><strong>Mật khẩu</strong><span>Đổi mật khẩu cần xác minh lại tài khoản.</span></div>
+              </section>
+              <section class="account-content-panel" data-account-panel="orders" hidden><div class="account-panel-heading"><h1>Lịch sử đơn hàng</h1></div><div class="account-subtabs"><button class="is-current" type="button" data-order-kind="vehicles" aria-pressed="true">Xe ô tô - Xe máy điện</button><button type="button" data-order-kind="accessories" aria-pressed="false">Phụ kiện xe</button></div><div data-account-record-list="orders"></div></section>
+              <section class="account-content-panel" data-account-panel="service" hidden><div class="account-panel-heading"><h1>Bảo dưỡng - Sửa chữa</h1></div><div data-account-record-list="service"></div></section>
+              <section class="account-content-panel" data-account-panel="rental" hidden><div class="account-panel-heading"><h1>Thuê pin</h1></div><div data-account-record-list="rental"></div></section>
+              <section class="account-content-panel" data-account-panel="charge" hidden><div class="account-panel-heading"><h1>Lịch sử sạc pin</h1></div><div data-account-record-list="charge"></div></section>
+              <section class="account-content-panel" data-account-panel="cars" hidden><div class="account-panel-heading"><h1>Xe của tôi</h1></div><div data-account-record-list="cars"></div></section>
+            </div>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+  <footer data-site-footer></footer>
+  <div data-cart-root></div>
+</body>
+</html>

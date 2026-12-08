@@ -52,7 +52,7 @@
   function imageSource(image) {
     if (!image) return "";
     if (/^(?:[a-z]+:)?\/\//i.test(image) || image.charAt(0) === "/" || image.indexOf("assets/") === 0) return image;
-    return "assets/images/" + image;
+    return window.siteAsset ? window.siteAsset("assets/images/" + image) : "../assets/images/" + image;
   }
   function itemCount() {
     return cart.reduce(function (total, item) {
@@ -173,7 +173,7 @@
     if (!user || !user.email) {
       if (message) message.textContent = "Vui lòng đăng nhập tài khoản khách hàng để lưu đơn hàng.";
       setOpen(false);
-      window.location.hash = "#account";
+      window.location.href = window.siteRoute ? window.siteRoute("account") : "tai-khoan-khach-hang.html";
       return;
     }
     if (user.role === "admin") {

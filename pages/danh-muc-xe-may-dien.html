@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VinFast - Xe máy điện">
+  <title>Xe máy điện | VinFast</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/account-admin.css">
+  <link rel="stylesheet" href="../css/showcase.css">
+  <link rel="stylesheet" href="../css/home-extras.css">
+  <script defer src="../js/products.js"></script>
+  <script defer src="../js/vehicle-details.js"></script>
+  <script defer src="../js/cart.js"></script>
+  <script defer src="../js/filters.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/account.js"></script>
+  <script defer src="../js/admin.js"></script>
+</head>
+<body data-page="bikes">
+  <header data-site-header></header>
+  <main>
+<section class="page-view catalog-layout section-shell" id="bikes" data-page-view="bikes" data-catalog="bikes">
+      <aside class="catalog-sidebar" aria-label="Danh mục xe máy điện">
+        <div class="side-links category-labels" aria-label="Danh mục xe máy điện">
+          <button type="button" class="is-current" data-category-filter="premium" aria-pressed="true">
+            Xe cao cấp
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+          <button type="button" data-category-filter="mid" aria-pressed="false">
+            Xe trung cấp
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+          <button type="button" data-category-filter="popular" aria-pressed="false">
+            Xe phổ thông
+            <span class="category-arrow" aria-hidden="true">›</span>
+          </button>
+        </div>
+        <div class="sidebar-divider"></div>
+        <h3>Công cụ hỗ trợ khách hàng</h3>
+        <a class="support-link" href="dang-ky-lai-thu.html">Đăng ký lái thử <span aria-hidden="true">→</span></a>
+      </aside>
+      <section class="catalog-main">
+        <div class="product-grid bike-grid" data-product-grid></div>
+        <div class="catalog-close">
+          <a class="button button-soft" href="trang-chu.html">Đóng</a>
+        </div>
+      </section>
+      <section class="car-detail-view bike-detail-view" data-bike-detail-view hidden>
+        <div class="car-detail-toolbar">
+          <button type="button" class="car-detail-back" data-bike-detail-close>← Quay lại danh sách xe máy điện</button>
+          <div class="car-detail-tabs" aria-label="Thông tin xe máy điện">
+            <span class="is-active">Thông tin xe</span>
+            <a href="dang-ky-lai-thu.html">Đăng ký lái thử</a>
+          </div>
+        </div>
+        <div class="car-detail-content" data-bike-detail-content></div>
+      </section>
+    </section>
+  </main>
+  <footer data-site-footer></footer>
+  <div data-cart-root></div>
+</body>
+</html>

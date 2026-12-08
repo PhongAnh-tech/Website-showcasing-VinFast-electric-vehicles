@@ -1,15 +1,21 @@
 (function () {
   "use strict";
 
+  var routeFiles = { home: "trang-chu.html", about: "gioi-thieu.html", cars: "danh-muc-o-to.html", bikes: "danh-muc-xe-may-dien.html", accessories: "phu-kien.html", aftersales: "dich-vu-hau-mai.html", charging: "pin-va-tram-sac.html", "car-charging": "pin-va-sac-o-to-dien.html", "bike-charging": "pin-va-sac-xe-may-dien.html", energy: "luu-tru-nang-luong.html", account: "tai-khoan-khach-hang.html", admin: "quan-tri.html", "test-drive": "dang-ky-lai-thu.html" };
+  function routeUrl(page) { return routeFiles[page] || page + ".html"; }
+  function assetUrl(path) { return "../" + path; }
+  window.siteRoute = routeUrl;
+  window.siteAsset = assetUrl;
+
   // Điều hướng chính và tên hiển thị của từng trang.
   var navItems = [
-    { key: "about", label: "Giới thiệu", href: "#about" },
-    { key: "cars", label: "Ô tô", href: "#cars" },
-    { key: "bikes", label: "Xe máy điện", href: "#bikes" },
-    { key: "accessories", label: "Phụ kiện xe", href: "#accessories" },
-    { key: "aftersales", label: "Dịch vụ hậu mãi", href: "#aftersales" },
-    { key: "charging", label: "Pin và trạm sạc", href: "#charging" },
-    { key: "energy", label: "Lưu trữ năng lượng", href: "#energy" }
+    { key: "about", label: "Giới thiệu", href: "gioi-thieu.html" },
+    { key: "cars", label: "Ô tô", href: "danh-muc-o-to.html" },
+    { key: "bikes", label: "Xe máy điện", href: "danh-muc-xe-may-dien.html" },
+    { key: "accessories", label: "Phụ kiện xe", href: "phu-kien.html" },
+    { key: "aftersales", label: "Dịch vụ hậu mãi", href: "dich-vu-hau-mai.html" },
+    { key: "charging", label: "Pin và trạm sạc", href: "pin-va-tram-sac.html" },
+    { key: "energy", label: "Lưu trữ năng lượng", href: "luu-tru-nang-luong.html" }
   ];
 
   var pageTitles = {
@@ -68,18 +74,18 @@
       header.className = "site-header";
       header.innerHTML = [
         '<div class="header-inner">',
-        '<a class="brand" href="#home" aria-label="VinFast - Trang chủ">',
-        '<img class="brand-logo" src="assets/images/vinfast-logo.png" alt="VINFAST">',
+        '<a class="brand" href="trang-chu.html" aria-label="VinFast - Trang chủ">',
+        '<img class="brand-logo" src="' + assetUrl("assets/images/vinfast-logo.png") + '" alt="VINFAST">',
         '</a>',
         '<nav class="primary-nav" data-primary-nav aria-label="Điều hướng chính">',
         links,
         '</nav>',
         '<div class="header-actions">',
         '<div class="header-account-menu" data-account-menu-root>',
-        '<a class="header-account" href="#account" data-account-menu-toggle aria-expanded="false" aria-label="Tài khoản"><span class="account-avatar-small" data-account-avatar aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 21a7 7 0 0 1 14 0"></path></svg></span><span data-account-label hidden></span></a>',
+        '<a class="header-account" href="tai-khoan-khach-hang.html" data-account-menu-toggle aria-expanded="false" aria-label="Tài khoản"><span class="account-avatar-small" data-account-avatar aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="8" r="3.5"></circle><path d="M5 21a7 7 0 0 1 14 0"></path></svg></span><span data-account-label hidden></span></a>',
         '<div class="account-menu-popover" data-account-menu hidden></div>',
         '</div>',
-        '<a class="button button-primary header-drive" href="#test-drive">Đăng ký lái thử</a>',
+        '<a class="button button-primary header-drive" href="dang-ky-lai-thu.html">Đăng ký lái thử</a>',
         '<button class="menu-toggle" type="button" data-menu-toggle aria-label="Mở menu" aria-expanded="false">',
         '<span></span><span></span><span></span>',
         '</button>',
@@ -107,8 +113,8 @@
         '</section>',
         '<div class="footer-content">',
         '<section class="footer-company">',
-        '<a class="brand footer-brand" href="#home">',
-        '<img class="brand-logo" src="assets/images/vinfast-logo.png" alt="VINFAST">',
+        '<a class="brand footer-brand" href="trang-chu.html">',
+        '<img class="brand-logo" src="' + assetUrl("assets/images/vinfast-logo.png") + '" alt="VINFAST">',
         '</a>',
         '<p>Công ty Cổ phần VinFast Việt Nam</p>',
         '<p><strong>MST/MSDN:</strong> 0202357718 do Sở Tài Chính Thành phố Hải Phòng cấp lần đầu ngày 19/06/2026 và các lần thay đổi tiếp theo.</p>',
@@ -118,11 +124,11 @@
         '</section>',
         '<nav class="footer-nav" aria-label="Liên kết VinFast">',
         '<h2>Về VinFast</h2>',
-        '<a href="#about">Về VinGroup</a>',
-        '<a href="#about">Tin tức</a>',
-        '<a href="#aftersales">Showroom &amp; Đại lý</a>',
-        '<a href="#aftersales">Điều khoản chính sách</a>',
-        '<a href="#about">Cơ hội nghề nghiệp</a>',
+        '<a href="gioi-thieu.html">Về VinGroup</a>',
+        '<a href="gioi-thieu.html">Tin tức</a>',
+        '<a href="dich-vu-hau-mai.html">Showroom &amp; Đại lý</a>',
+        '<a href="dich-vu-hau-mai.html">Điều khoản chính sách</a>',
+        '<a href="gioi-thieu.html">Cơ hội nghề nghiệp</a>',
         '</nav>',
         '<section class="footer-contact">',
         '<h2>Dịch vụ khách hàng</h2>',
@@ -141,9 +147,9 @@
         '<div class="footer-bottom">',
         '<div class="footer-links">',
         '<span>Hệ sinh thái</span>',
-        '<a href="#home">VinHomes</a>',
-        '<a href="#home">Vinmec</a>',
-        '<a href="#home">Vinpearl</a>',
+        '<a href="trang-chu.html">VinHomes</a>',
+        '<a href="trang-chu.html">Vinmec</a>',
+        '<a href="trang-chu.html">Vinpearl</a>',
         '</div>',
         '<div class="footer-legal">',
         '<div class="footer-legal-badge"><span aria-hidden="true">✓</span><span>ĐÃ THÔNG BÁO<br> BỘ CÔNG THƯƠNG</span></div>',
@@ -163,12 +169,12 @@
 
     function updatePage() {
       var requestedPage = window.location.hash.slice(1);
-      var selectedView = requestedPage
+      var selectedView = views.length === 1 ? views[0] : requestedPage
         ? Array.from(views).find(function (view) { return view.dataset.pageView === requestedPage; })
         : document.querySelector('[data-page-view="home"]');
       if (!selectedView) return;
       var page = selectedView.dataset.pageView;
-      if (page === "admin" && (!window.siteCurrentUser || window.siteCurrentUser.role !== "admin")) { window.location.hash = "#account"; return; }
+      if (page === "admin" && (!window.siteCurrentUser || window.siteCurrentUser.role !== "admin")) { window.location.href = routeUrl("account"); return; }
       var changed = document.body.dataset.page !== page;
       views.forEach(function (view) { view.hidden = view !== selectedView; });
       document.body.dataset.page = page;
@@ -288,7 +294,7 @@
       title.textContent = currentGroup === "personal" && product.id === "vf-wild"
         ? "VF WILD"
         : product.name;
-      featuredVehicle.src = "assets/images/" + product.image;
+      featuredVehicle.src = assetUrl("assets/images/" + product.image);
       featuredVehicle.alt = "Ô tô điện " + product.name;
       featuredVehicle.hidden = false;
       renderSpecs(product.id);
@@ -406,7 +412,7 @@
 
       var activeProduct = items[activeIndex];
       var specs = specifications[activeProduct.id];
-      image.src = "assets/images/" + activeProduct.image;
+      image.src = assetUrl("assets/images/" + activeProduct.image);
       image.alt = "Xe máy điện " + activeProduct.name;
       name.textContent = activeProduct.name;
       speed.textContent = specs ? specs.speed : "—";
@@ -471,7 +477,7 @@
 
     function show(index) {
       active = (index + banners.length) % banners.length;
-      image.src = "assets/images/" + banners[active].src;
+      image.src = assetUrl("assets/images/" + banners[active].src);
       image.alt = banners[active].alt;
     }
 
@@ -774,7 +780,7 @@
       });
       if (testDriveImage) {
         image.classList.toggle("is-bike", type === "bike");
-        testDriveImage.src = type === "car" ? "assets/images/test-drive-car.png" : "assets/images/bike-kinet.png";
+        testDriveImage.src = type === "car" ? assetUrl("assets/images/test-drive-car.png") : assetUrl("assets/images/bike-kinet.png");
         testDriveImage.alt = type === "car" ? "Ô tô VinFast đăng ký lái thử" : "Xe máy điện VinFast đăng ký lái thử";
       }
       setMessage(message, "Thông tin chỉ được kiểm tra và lưu trên trình duyệt, chưa gửi đến VinFast.", "");

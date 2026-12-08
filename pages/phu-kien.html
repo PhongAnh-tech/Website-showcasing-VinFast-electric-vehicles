@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VinFast - Phụ kiện xe">
+  <title>Phụ kiện xe | VinFast</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/account-admin.css">
+  <link rel="stylesheet" href="../css/showcase.css">
+  <link rel="stylesheet" href="../css/home-extras.css">
+  <script defer src="../js/products.js"></script>
+  <script defer src="../js/vehicle-details.js"></script>
+  <script defer src="../js/cart.js"></script>
+  <script defer src="../js/filters.js"></script>
+  <script defer src="../js/main.js"></script>
+  <script defer src="../js/account.js"></script>
+  <script defer src="../js/admin.js"></script>
+</head>
+<body data-page="accessories">
+  <header data-site-header></header>
+  <main>
+<section class="page-view" id="accessories" data-page-view="accessories" data-catalog="accessories">
+      <section class="accessory-intro section-shell">
+        <aside class="category-box">
+          <h1>Danh mục sản phẩm</h1>
+          <button type="button" class="category-choice is-current" data-category-filter="all" aria-pressed="true">Sản phẩm mới</button>
+          <button type="button" class="category-choice" data-category-filter="lifestyle" aria-pressed="false">Phong cách sống</button>
+          <div class="category-choice-row">
+            <button type="button" class="category-choice" data-category-filter="car-electric" aria-pressed="false">Phụ kiện ô tô điện</button>
+            <button type="button" class="category-toggle" data-category-toggle aria-label="Mở danh mục phụ kiện ô tô điện" aria-expanded="false" aria-controls="electric-accessory-submenu">
+              <span aria-hidden="true">⌄</span>
+            </button>
+          </div>
+          <div class="category-submenu" id="electric-accessory-submenu" aria-label="Danh mục phụ kiện ô tô điện" hidden>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf9" aria-pressed="false">Phụ kiện VF9</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf8" aria-pressed="false">Phụ kiện VF8</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf7" aria-pressed="false">Phụ kiện VF7</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf6" aria-pressed="false">Phụ kiện VF6</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="nerio-green" aria-pressed="false">Phụ kiện Nerio Green</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="limo-green" aria-pressed="false">Phụ kiện Limo Green</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf5" aria-pressed="false">Phụ kiện VF5</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="vf3" aria-pressed="false">Phụ kiện VF3</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="ec-van" aria-pressed="false">Phụ kiện EC Van</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="minio-green" aria-pressed="false">Phụ kiện Minio Green</button>
+            <button type="button" class="category-choice category-choice-nested" data-category-filter="charging" aria-pressed="false">Sạc ô tô điện</button>
+          </div>
+          <button type="button" class="category-choice" data-category-filter="bike" aria-pressed="false">Phụ kiện xe máy điện</button>
+          <button type="button" class="category-choice" data-category-filter="car-gasoline" aria-pressed="false">Phụ kiện ô tô xăng</button>
+        </aside>
+        <div class="accessory-banner">
+          <img src="../assets/images/accessory-banner.jpg" alt="Banner phụ kiện xe VinFast">
+        </div>
+      </section>
+      <section class="section-shell accessory-catalog">
+        <div class="catalog-toolbar accessory-toolbar">
+          <label class="category-select">Chọn danh mục phụ kiện
+            <select data-mobile-category aria-label="Chọn danh mục phụ kiện">
+              <option value="all">Sản phẩm mới · Tất cả danh mục</option>
+              <option value="lifestyle">Phong cách sống</option>
+              <option value="car-electric">Phụ kiện ô tô điện · Tất cả mẫu xe</option>
+              <option value="vf9">Phụ kiện VF9</option>
+              <option value="vf8">Phụ kiện VF8</option>
+              <option value="vf7">Phụ kiện VF7</option>
+              <option value="vf6">Phụ kiện VF6</option>
+              <option value="nerio-green">Phụ kiện Nerio Green</option>
+              <option value="limo-green">Phụ kiện Limo Green</option>
+              <option value="vf5">Phụ kiện VF5</option>
+              <option value="vf3">Phụ kiện VF3</option>
+              <option value="ec-van">Phụ kiện EC Van</option>
+              <option value="minio-green">Phụ kiện Minio Green</option>
+              <option value="charging">Sạc ô tô điện</option>
+              <option value="bike">Phụ kiện xe máy điện</option>
+              <option value="car-gasoline">Phụ kiện ô tô xăng</option>
+            </select>
+          </label>
+          <label class="search-field">
+            <span class="visually-hidden">Tìm kiếm sản phẩm</span>
+            <input type="search" data-search placeholder="Tìm kiếm sản phẩm?">
+            <span aria-hidden="true">⌕</span>
+          </label>
+          <label>
+            Sắp xếp
+            <select data-sort>
+              <option value="newest">Mới nhất</option>
+              <option value="name">Tên A–Z</option>
+              <option value="price-asc">Giá tăng dần</option>
+              <option value="price-desc">Giá giảm dần</option>
+            </select>
+          </label>
+          <p>Hiển thị <strong data-result-count>0</strong> sản phẩm</p>
+          <button class="cart-open button button-soft" type="button" data-cart-open aria-label="Mở giỏ hàng">
+            <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3 4h2l2.2 10.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 1.9-1.4L22 8H6"></path>
+              <circle cx="10" cy="19" r="1.3"></circle>
+              <circle cx="18" cy="19" r="1.3"></circle>
+            </svg>
+            <span data-cart-count>0</span>
+          </button>
+        </div>
+        <p class="demo-notice">Danh sách và giá sản phẩm được cập nhật theo tài liệu bạn cung cấp.</p>
+        <div class="product-grid accessory-grid" data-product-grid></div>
+        <button class="button button-outline load-more" type="button" data-load-more hidden>Xem thêm</button>
+      </section>
+    </section>
+  </main>
+  <footer data-site-footer></footer>
+  <div data-cart-root></div>
+</body>
+</html>
